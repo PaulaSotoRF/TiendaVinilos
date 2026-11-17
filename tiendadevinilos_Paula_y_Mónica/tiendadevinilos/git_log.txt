@@ -1,0 +1,23 @@
+* 596cf55 Resolución de conflictos
+* 0797b79 Actualización de index.html y styles.css (propuesta coleccionista)
+* 19b8373 Rediseño del footer y reorganización (propuesta comercial)
+* acc9d88 Cambio de tipografías (propuesta comercial)
+* 460bed9 Cambio de colores (propuesta comercial)
+* a3a14bf Cambio de precio y oferta (propuesta comercial)
+* 3a99694 Reescribir la descripción (propuesta comercial)
+* 7a40cda Cambia el título principal (propuesta comercial)
+* e315c69 Arreglar conflictos entre las dos ramas
+*   4eb94a9 Resueltos conflictos entre rama-cuerpo y rama-footer
+|\  
+| * 67af922 footer con formulario, enlaces y minilogo
+* | c4608fc Resueltos conflictos entre rama-cuerpo
+* | 29d3695 historias y video grupos
+|/  
+* 67edcbc Añade el pie de página
+* 456b08b Mejora los estilos del contenido
+* 40f1412 Corrige un error de staging y actualiza los estilos
+* 734be06 Añade contenido a la página principal
+* 0243263 Crea la estructura inicial del proyecto
+* 2038389 Agent host session dac38aca-afd1-46de-8e46-ec0b0f491813 - turn 1
+* 4f549a6 Agent host session dac38aca-afd1-46de-8e46-ec0b0f491813 - turn 1 start
+* 8dff5d8 Agent host session dac38aca-afd1-46de-8e46-ec0b0f491813 - baseline checkpoint
