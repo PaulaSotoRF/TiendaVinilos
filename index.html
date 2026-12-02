@@ -19,22 +19,26 @@
 </head>
 
 <body>
+<!-- Menú lateral desplegable -->
+<aside class="menu">
+    <div class="menu-heading">
+        <h2><a href="#inicio">Vinyl<span>.</span></a></h2>
 
-    <!-- Menú lateral -->
-    <aside class="menu">
-        <h2 style="color: rgb(214, 166, 79);">Vinyl<span>.</span></h2>
+        <button class="menu-toggle" type="button" aria-expanded="true" aria-controls="menu-links">
+            ☰ Secciones
+        </button>
+    </div>
 
-        <nav>
-            <a href="#inicio">Inicio</a>
-            <a href="#oferta">Oferta</a>
-            <a href="#nosotros">Sobre nosotros</a>
-            <a href="#catalogo">Catálogo</a>
-            <a href="#relevantes">Relevantes</a>
-            <a href="#historias">Historias</a>
-            <a href="#contacto">Contacto</a>
-        </nav>
-    </aside>
-
+    <nav id="menu-links" class="menu-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#nosotros">Sobre nosotros</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#relevantes">Relevantes</a>
+        <a href="#historias">Historias</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</aside>
     <div class="page">
 
         <header>
@@ -425,6 +429,27 @@
                     </ul>
                 </div>
 
+                <div class="menu-acordeon">
+                    <h3>Sobre Vinyl Records</h3>
+
+                    <p>
+                        Descubre nuestra colección de discos de vinilo.
+                    </p>
+
+                    <details>
+                        <summary>Leer más</summary>
+
+                        <p>
+                            En Vinyl Records somos apasionados de la música
+                            y de la cultura del vinilo. Ofrecemos una selección
+                            de discos de diferentes géneros musicales, desde
+                            clásicos del rock hasta jazz, soul y música moderna.
+                            Nuestro objetivo es mantener viva la experiencia
+                            de escuchar música en vinilo.
+                        </p>
+                    </details>
+                </div>
+
                 <!-- Columna 3: Síguenos -->
                 <div class="footer-col">
                     <h3>Síguenos</h3>
@@ -467,6 +492,14 @@
     </div>
 
     <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+const menuLinks = document.querySelector(".menu-links");
+
+menuToggle.addEventListener("click", () => {
+    const abierto = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!abierto));
+    menuLinks.classList.toggle("is-collapsed", abierto);
+});
         const spotlight = document.querySelector(".spotlight");
         const slides = [...spotlight.querySelectorAll(".spotlight-slide")];
         const counter = spotlight.querySelector(".spotlight-counter");
