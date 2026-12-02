@@ -42,7 +42,34 @@
             <a href="#contacto">Contacto</a>
         </nav>
     </aside>
+        <!-- Texto en movimiento -->
+    <div class="marquee">
+        <div class="marquee-content">
+            <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
+            <span>VINYL · LA MÚSICA NUNCA SE DETIENE · DESCUBRE NUEVOS SONIDOS · </span>
+        </div>
+    </div>
+<!-- Menú lateral desplegable -->
+<aside class="menu">
+    <div class="menu-heading">
+        <h2><a href="#inicio">Vinyl<span>.</span></a></h2>
 
+        <button class="menu-toggle" type="button" aria-expanded="true" aria-controls="menu-links">
+            ☰ Secciones
+        </button>
+    </div>
+
+
+    <nav id="menu-links" class="menu-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#nosotros">Sobre nosotros</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#relevantes">Relevantes</a>
+        <a href="#historias">Historias</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</aside>
     <div class="page">
 
         <header>
@@ -83,6 +110,8 @@
                 </div>
 
             </section>
+
+            
 
             
             <section class="offer-section" id="oferta" aria-labelledby="offer-title">
@@ -140,7 +169,7 @@
                 <h2>Sobre nosotros</h2>
 
                 <p>
-                    Fundada en 1986, <strong style="color: rgb(214, 166, 79);">Vinyl Records</strong> lleva
+                    Fundada en 1986, <strong>Vinyl Records</strong> lleva
                      durante casi cuatro décadas vendiendo vinilos de todas las
                      categorías. Desde los más clásicos a los más actuales. Tus vinilos, en un solo lugar.
                 </p>
@@ -431,6 +460,27 @@
                     </ul>
                 </div>
 
+                <div class="menu-acordeon">
+                    <h3>Sobre Vinyl Records</h3>
+
+                    <p>
+                        Descubre nuestra colección de discos de vinilo.
+                    </p>
+
+                    <details>
+                        <summary>Leer más</summary>
+
+                        <p>
+                            En Vinyl Records somos apasionados de la música
+                            y de la cultura del vinilo. Ofrecemos una selección
+                            de discos de diferentes géneros musicales, desde
+                            clásicos del rock hasta jazz, soul y música moderna.
+                            Nuestro objetivo es mantener viva la experiencia
+                            de escuchar música en vinilo.
+                        </p>
+                    </details>
+                </div>
+
                 <!-- Columna 3: Síguenos -->
                 <div class="footer-col">
                     <h3>Síguenos</h3>
@@ -465,7 +515,7 @@
 
             </div>
         </footer>
-        <footer style="color: red">
+        <footer>
             <span>Patrocinado por Prime Systems</span>
             <span>Colaboración con SoundWave</span>
         </footer>
@@ -473,6 +523,14 @@
     </div>
 
     <script>
+        const menuToggle = document.querySelector(".menu-toggle");
+const menuLinks = document.querySelector(".menu-links");
+
+menuToggle.addEventListener("click", () => {
+    const abierto = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!abierto));
+    menuLinks.classList.toggle("is-collapsed", abierto);
+});
         const spotlight = document.querySelector(".spotlight");
         const slides = [...spotlight.querySelectorAll(".spotlight-slide")];
         const counter = spotlight.querySelector(".spotlight-counter");

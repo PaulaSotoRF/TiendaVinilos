@@ -3,14 +3,14 @@
    ===================================================== */
 
 :root {
-    --bg: #14090c;
-    --bg-soft: #1d0d12;
-    --card: #240f16;
-    --cream: #fff7ec;
-    --muted: #c9b3a6;
-    --orange: #ff3b30;
-    --orange-light: #ffc83d;
-    --line: rgba(255,255,255,.14);
+    --bg: #0d0d0d;
+    --bg-soft: #151515;
+    --card: #191919;
+    --cream: #f4efe6;
+    --muted: #99938b;
+    --orange: #d87535;
+    --orange-light: #ef9a5b;
+    --line: rgba(255,255,255,.10);
 }
 
 * {
@@ -68,6 +68,7 @@ body::before {
     display: flex;
     flex-direction: column;
 }
+
 
 .menu h2 {
     font-family: "Space Grotesk", sans-serif;
@@ -178,11 +179,13 @@ header {
    ===================================================== */
 
 .hero {
-    min-height: 620px;
+    min-height: 760px;
+
     display: grid;
-    grid-template-columns: 1.1fr .9fr;
+    grid-template-columns: .9fr 1.1fr;
+
     align-items: center;
-    gap: 50px;
+    gap: 80px;
 }
 
 .intro {
@@ -893,7 +896,6 @@ h1 {
 }
 
 .offer-image {
-    order: 2;
     aspect-ratio: 1;
     overflow: hidden;
     background: #080808;
@@ -916,35 +918,16 @@ h1 {
 }
 
 .offer-price {
-    margin: 0 0 24px;
-    color: #fff;
+    margin: 0 0 20px;
+    color: var(--orange-light);
     font-family: "Space Grotesk", sans-serif;
-    font-size: clamp(56px, 7vw, 88px);
-    font-weight: 800;
-    letter-spacing: -3px;
-    line-height: 1;
-    text-shadow: 0 0 30px rgba(216,117,53,.6);
+    font-size: clamp(36px, 4vw, 50px);
+    font-weight: 700;
+    letter-spacing: -2px;
 }
 
 .offer-price span {
     font-size: .65em;
-}
-
-.old-price {
-    font-size: .4em;
-    color: var(--muted);
-    margin-right: 12px;
-}
-
-.offer-tag {
-    font-style: normal;
-    font-size: .3em;
-    background: var(--orange);
-    color: #fff;
-    padding: 6px 12px;
-    border-radius: 6px;
-    vertical-align: middle;
-    margin-left: 12px;
 }
 
 .offer-description {
@@ -1567,22 +1550,24 @@ footer {
     .historia-youtube {
         transition: none;
     }
-
+<<<<<<< HEAD
+}
+=======
 }
 
 .site-footer {
-    background-color: #ff3b30;
-    color: #fff7ec;
-    font-family: "Poppins", sans-serif;
-    padding: 60px 20px 30px 20px;
-    border-top: 4px solid #ffc83d;
-}
+        background-color: #121212;
+        color: #b3b3b3;
+        font-family: Arial, sans-serif;
+        padding: 60px 20px 30px 20px;
+        border-top: 1px solid #282828;
+    }
 
     .footer-container {
         max-width: 1200px;
         margin: 0 auto;
         display: grid;
-        grid-template-columns: 2fr 1.5fr 1fr 1fr;
+        grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
         gap: 40px;
         align-items: start;
     }
@@ -1791,3 +1776,4 @@ footer {
             text-align: left;
         }
     }
+>>>>>>> rama-footer
