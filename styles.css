@@ -1833,3 +1833,37 @@ footer {
     margin-top: 0;
     pointer-events: none;
 }
+
+/* TEXTO EN MOVIMIENTO */
+.marquee {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 18px 0;
+    background: rgb(214, 166, 79);
+    color: #111;
+}
+
+.marquee-content {
+    display: flex;
+    width: max-content;
+    animation: mover-marquee 20s linear infinite;
+}
+
+.marquee-content span {
+    display: block;
+    flex-shrink: 0;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    padding-right: 40px;
+}
+
+@keyframes mover-marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
