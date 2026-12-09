@@ -366,13 +366,13 @@
                     <div class="historia-video">
                         <h3>Descubre su música</h3>
 
-                        <div class="video-container">
-                            <iframe
-                                src="./brunomars.mp4"
-                                title="Vídeo musical de Bruno Mars"
-                                loading="lazy"
-                                allowfullscreen>
-                            </iframe>
+                        <div class="bm-player">
+                            <img id="bmGif" src="./img/bruno-mars.gif" alt="Bruno Mars bailando" class="bm-gif">
+                            <video id="bmVideo" src="brunomars.mp4"
+                                loop playsinline preload="auto"
+                                style="width:100%; border-radius:15px;">
+                            </video>
+                            <button id="bmBtn" type="button">▶ Escuchar a Bruno Mars</button>
                         </div>
 
                         <a
@@ -502,6 +502,18 @@
     </div>
 
     <script>
+        const bmAudio = document.getElementById("bmAudio");
+const bmBtn = document.getElementById("bmBtn");
+
+bmBtn.addEventListener("click", () => {
+    if (bmAudio.paused) {
+        bmAudio.play();
+        bmBtn.textContent = "⏸ Pausar";
+    } else {
+        bmAudio.pause();
+        bmBtn.textContent = "▶ Escuchar a Bruno Mars";
+    }
+});
         const menuToggle = document.querySelector(".menu-toggle");
 const menuLinks = document.querySelector(".menu-links");
 
