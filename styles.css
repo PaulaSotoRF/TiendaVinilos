@@ -1890,3 +1890,33 @@ footer {
     font-weight: 700;
     cursor: pointer;
 }
+
+
+.bm-player {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.bm-gif,
+.bm-player video {
+    width: 100%;
+    border-radius: 15px;
+    display: block;
+}
+
+.bm-player button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px;
+    background: #e91e63;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.bm-player button:hover {
+    background: #c2185b;
+}
