@@ -366,14 +366,29 @@
                     <div class="historia-video">
                         <h3>Descubre su música</h3>
 
+                       
                         <div class="bm-player">
-                            <img id="bmGif" src="./img/bruno-mars.gif" alt="Bruno Mars bailando" class="bm-gif">
-                            <video id="bmVideo" src="brunomars.mp4"
-                                loop playsinline preload="auto"
-                                style="width:100%; border-radius:15px;">
-                            </video>
-                            <button id="bmBtn" type="button">▶ Escuchar a Bruno Mars</button>
-                        </div>
+
+   <div style="display:flex; gap:10px; width:100%; align-items:flex-start;">
+
+    <img
+        src="./img/bruno-mars.gif"
+        alt="Bruno Mars GIF"
+        style="width:50%; border-radius:15px; display:block;"
+    />
+
+    <video
+        id="bmVideo"
+        src="./bruno-mars.mp4"
+        controls
+        loop
+        playsinline
+        preload="auto"
+        style="width:50%; border-radius:15px; display:block;"
+    ></video>
+
+</div>
+
 
                         <a
                             class="catalog-link"
@@ -502,18 +517,37 @@
     </div>
 
     <script>
-        const bmAudio = document.getElementById("bmAudio");
+
+const bmGif = document.getElementById("bmGif");
+const bmVideo = document.getElementById("bmVideo");
 const bmBtn = document.getElementById("bmBtn");
 
-bmBtn.addEventListener("click", () => {
-    if (bmAudio.paused) {
-        bmAudio.play();
-        bmBtn.textContent = "⏸ Pausar";
+bmBtn.addEventListener("click", async () => {
+
+    if (bmVideo.paused) {
+        bmGif.style.display = "none";
+        bmVideo.style.display = "block";
+
+        bmVideo.muted = false;
+        bmVideo.defaultMuted = false;
+        bmVideo.volume = 1;
+
+
+        try {
+            await bmVideo.play();
+            bmBtn.textContent = "⏸ Pausar a Bruno Mars";
+        } catch (error) {
+            console.error("Error:", error);
+            bmBtn.textContent = "No se pudo reproducir";
+        }
+
     } else {
-        bmAudio.pause();
+        bmVideo.pause();
         bmBtn.textContent = "▶ Escuchar a Bruno Mars";
     }
 });
+
+
         const menuToggle = document.querySelector(".menu-toggle");
 const menuLinks = document.querySelector(".menu-links");
 
